@@ -6,7 +6,8 @@
       "telemetry_property": {
         "slug": "meta",
         "name": "Hotel8:Meta Telemetry"
-      }
+      },
+      "exposure": "internal"
     }
   ]
 }
