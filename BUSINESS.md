@@ -23,7 +23,7 @@
 | Rate verification | Ad-vs-inventory verification gate |
 | Sync operations | Full and partial (ARI) syncs with a ledger |
 | Click attribution | Click telemetry tied to booking references |
-| Admin console | RFW pages incl. shared Shield policy admin |
+| Admin console | SDUI pages incl. shared Shield policy admin |
 
 **What the service does NOT own (business boundary)**
 
