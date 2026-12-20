@@ -467,6 +467,7 @@ pub async fn sync_ari(
     let horizon = today + chrono::Duration::days(90);
     let inv = state
         .pms_client
+        .for_tenant(env_id)
         .get_inventory(property_id, &today.to_string(), &horizon.to_string())
         .await
         .map_err(|e| {
@@ -583,6 +584,7 @@ pub async fn full_sync(
         let horizon = today + chrono::Duration::days(365);
         let inv = state
             .pms_client
+            .for_tenant(env_id)
             .get_inventory(property_id, &today.to_string(), &horizon.to_string())
             .await
             .map_err(|e| {
@@ -693,6 +695,7 @@ pub async fn verify_rate_accuracy(
     let horizon = today + chrono::Duration::days(90);
     let inv = state
         .pms_client
+        .for_tenant(env_id)
         .get_inventory(property_id, &today.to_string(), &horizon.to_string())
         .await
         .map_err(|e| {
@@ -824,6 +827,7 @@ pub async fn push_content(
     // B1: room types via the PMS HTTP API.
     let room_types = state
         .pms_client
+        .for_tenant(env_id)
         .list_room_types(property_id)
         .await
         .map_err(|e| {
